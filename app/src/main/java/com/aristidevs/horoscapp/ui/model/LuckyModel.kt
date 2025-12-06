@@ -4,6 +4,6 @@ import androidx.annotation.DrawableRes
 import androidx.annotation.StringRes
 
 data class LuckyModel(
-    @DrawableRes val image:Int,
-    @StringRes val text:Int
+    @param:DrawableRes val image:Int,
+    @param:StringRes val text:Int
 )

@@ -37,7 +37,7 @@ class HoroscopeDetailActivity : AppCompatActivity() {
     }
 
     private fun initListeners() {
-        binding.ivBack.setOnClickListener { onBackPressed() }
+        binding.ivBack.setOnClickListener { onBackPressedDispatcher.onBackPressed() }
     }
 
     private fun initUIState() {
